@@ -52,23 +52,9 @@ An intelligent study planning application built with **Python**, **Streamlit**, 
 ## 📂 Project Structure
 
 ```bash
-AI-Study-Planner/
-│
-├── app.py                 # Main Streamlit application
-├── requirements.txt       # Project dependencies
-├── data/
-│   ├── study_records.csv
-│   └── subjects.json
-│
-├── charts/
-│   └── generated_charts/
-│
-├── utils/
-│   ├── tracker.py
-│   ├── analytics.py
-│   └── ai_chat.py
-│
-└── README.md
+README.md
+requirements.txt
+smart_planner.py
 ```
 
 ---
